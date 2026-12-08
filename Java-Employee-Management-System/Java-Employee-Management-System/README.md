@@ -68,7 +68,5 @@ mvn exec:java
 - SQL CRUD operations
 - PreparedStatement and ResultSet
 
-## Suggested improvements
-Add input validation, department table and department-wise reports.
-
-> This is a learning project. Update the sample data and test all operations in your own environment before describing it as completed on your resume.
+## Star
+If you liked this project please hit with a star on my github profie!!
